@@ -1009,6 +1009,7 @@ yahoo.es
 yahoo.fr
 yammer.com
 yandex.com
+ybb.ne.jp
 yelp.com
 yepmail.net
 ymail.com
