@@ -509,6 +509,7 @@ israelmail.com
 it.com
 italymail.com
 japantimes.co.jp
+jerrsha.com
 jetblue.com
 jetbrains.com
 jetemail.net
@@ -860,6 +861,7 @@ spacex.com
 spainmail.com
 speedpost.net
 speedymail.org
+spkron.com
 splitwise.com
 splunk.com
 splunkcloud.com
@@ -917,6 +919,7 @@ ticketstripe.com
 tiktok.com
 tmxnet.com
 toke.com
+tomvle.com
 toothfairy.com
 torontomail.com
 transunion.com
